@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಪಾಡ್‌ಕಾಸ್ಟ್ ಸಂಚಯ - Kannada Podcasts | Podcast Sanchaya</title>
+<meta name="description" content="ಪಾಡ್‌ಕಾಸ್ಟ್ ಸಂಚಯ - listen to Kannada podcasts online: stories, talk, news, literature and more, plus India's top podcasts. A free, open podcast directory by Sanchaya.">
+<meta name="author" content="ಸಂಚಯ (Sanchaya)">
+<meta property="og:title" content="ಪಾಡ್‌ಕಾಸ್ಟ್ ಸಂಚಯ - Kannada Podcasts">
+<meta property="og:description" content="Kannada podcasts in one place, with a player in your browser.">
+<meta property="og:image" content="img/android-chrome-192x192.png">
+<meta property="og:locale" content="kn_IN">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#6a3aa0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Kannada:wght@600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@1,9..144,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="lattice"></div>
+<div class="wrap">
+
+<header class="hero">
+  <a class="brand" href="https://sanchaya.org" target="_blank" rel="noopener" aria-label="ಸಂಚಯ">
+    <img src="img/sanchaya-logo.png" alt="ಸಂಚಯ logo" class="brand-logo">
+  </a>
+  <div class="eyebrow">ಪಾಡ್‌ಕಾಸ್ಟ್ ಸಂಚಯ · an open podcast directory by Sanchaya</div>
+  <h1 class="title">ಪಾಡ್‌ಕಾಸ್ಟ್ <span class="accent">ಕೇಳಿ</span></h1>
+  <p class="tagline">Kannada podcasts in one place, then India's favourites.</p>
+</header>
+
+<nav class="tabs" role="tablist">
+  <button class="active" data-tab="kannada" role="tab">ಕನ್ನಡ<span class="en">Kannada</span></button>
+  <button data-tab="latest" role="tab">ಹೊಸತು<span class="en">New episodes</span></button>
+  <button data-tab="india" role="tab">ಭಾರತ<span class="en">India top</span></button>
+  <button data-tab="favs" role="tab">ಮೆಚ್ಚಿನವು<span class="en">Favourites</span></button>
+</nav>
+
+<div class="card">
+  <div class="toolbar">
+    <input id="filter" type="search" placeholder="ಹುಡುಕಿ · filter podcasts (story, news…)" aria-label="Filter podcasts" autocomplete="off">
+  </div>
+  <div id="show" class="show" hidden>
+    <button id="back" class="btn back">← ಹಿಂದೆ · back</button>
+    <div class="show-head">
+      <img id="sImg" alt="">
+      <div><h2 id="sTitle"></h2><p id="sAuthor" class="muted"></p><p id="sDesc"></p></div>
+    </div>
+  </div>
+  <p id="status" class="status" role="status">ಲೋಡ್ ಆಗುತ್ತಿದೆ… loading podcasts</p>
+  <ul id="list" class="stations"></ul>
+  <p class="add"><a href="https://github.com/sanchaya/podcastsanchaya/issues/new?template=add-podcast.yml" target="_blank" rel="noopener">＋ ಪಾಡ್‌ಕಾಸ್ಟ್ ಸೇರಿಸಿ · Add a podcast</a> <span>(needs a free GitHub account; a bot checks the feed and adds it)</span></p>
+</div>
+
+</div>
+
+<div class="player" id="player" hidden>
+  <img id="pLogo" alt="" class="p-logo">
+  <div class="p-meta"><b id="pName"></b><span id="pInfo"></span>
+    <input id="pSeek" type="range" min="0" max="0" step="1" value="0" aria-label="Seek"></div>
+  <button id="pBack" class="btn" aria-label="Back 15 seconds">↺15</button>
+  <button id="pToggle" class="btn primary" aria-label="Play or pause">❚❚</button>
+  <button id="pFwd" class="btn" aria-label="Forward 30 seconds">30↻</button>
+  <select id="pRate" aria-label="Playback speed"><option value="0.8">0.8×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+</div>
+<audio id="audio" preload="none"></audio>
+
+<footer>ಪಾಡ್‌ಕಾಸ್ಟ್ ಸಂಚಯ · audio plays from each podcast's own public feed · sister sites <a href="https://radio.sanchaya.net">ರೇಡಿಯೋ ಸಂಚಯ</a> and <a href="https://tv.sanchaya.net">ಟಿವಿ ಸಂಚಯ</a> · © <a href="https://sanchaya.org" target="_blank" rel="noopener">ಸಂಚಯ</a> ಮತ್ತು <a href="https://sanchifoundation.org" target="_blank" rel="noopener">ಸಂಚಿ ಫೌಂಡೇಶನ್</a></footer>
+
+<!-- data-cfasync: keep Cloudflare Rocket Loader from rewriting this; it breaks module scripts -->
+<script data-cfasync="false" src="app.js" type="module"></script>
+</body>
+</html>

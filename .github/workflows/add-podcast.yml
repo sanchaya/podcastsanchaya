@@ -1,0 +1,39 @@
+name: Add a submitted podcast
+on:
+  issues:
+    types: [opened, edited]
+permissions:
+  contents: write
+  issues: write
+concurrency: data # one writer at a time, shared with the nightly build
+jobs:
+  add:
+    if: contains(github.event.issue.labels.*.name, 'podcast-submission') && github.event.issue.state == 'open'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate and read the feed
+        id: test
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }} # untrusted: only ever read from the environment
+        run: node scripts/add-podcast.mjs && echo "ok=true" >> "$GITHUB_OUTPUT" || echo "ok=false" >> "$GITHUB_OUTPUT"
+      - name: Rebuild and commit
+        if: steps.test.outputs.ok == 'true'
+        run: |
+          git diff --quiet feeds.json && exit 0
+          node scripts/build.mjs
+          git config user.name "Om"
+          git config user.email "115216+omshivaprakash@users.noreply.github.com"
+          git add feeds.json data
+          git commit -m "Add submitted podcast (#${{ github.event.issue.number }})"
+          git pull --rebase && git push
+      - name: Reply on the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$N" --repo "$GITHUB_REPOSITORY" --body-file reply.md
+          if [ "${{ steps.test.outputs.ok }}" = true ]; then gh issue close "$N" --repo "$GITHUB_REPOSITORY"; fi
