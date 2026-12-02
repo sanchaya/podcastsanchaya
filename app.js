@@ -32,15 +32,44 @@ async function load() {
   }
 }
 
+let shown = [], page = 0, kind = podcastItem;
 function render() {
   const q = $('filter').value.trim();
-  const shown = items.filter(p => matches(p, q));
+  shown = items.filter(p => matches(p, q));
   const episodes = show || tab === 'latest';
+  kind = episodes ? episodeItem : podcastItem;
   $('status').textContent = tab === 'favs' && !items.length && !show
     ? 'No favourites yet. Tap ♥ on any podcast to save it here.'
     : episodes ? `${shown.length} ಸಂಚಿಕೆಗಳು · ${shown.length} episodes` : `${shown.length} ಪಾಡ್‌ಕಾಸ್ಟ್‌ಗಳು · ${shown.length} podcasts`;
-  $('list').replaceChildren(...shown.map(episodes ? episodeItem : podcastItem));
+  page = 0;
+  draw();
 }
+
+// No page scrolling: show only as many cards as fit in the list area, one page at a time.
+const CARD_W = 280;
+function perPage() {
+  const l = $('list'), cs = getComputedStyle(l), CARD_H = parseFloat(cs.gridAutoRows) || 64, GAP = parseFloat(cs.rowGap) || 10; // sizes come from style.css
+  return Math.max(1, Math.floor((l.clientWidth + GAP) / (CARD_W + GAP))) * Math.max(1, Math.floor((l.clientHeight + GAP) / (CARD_H + GAP)));
+}
+function draw() {
+  const n = perPage(), pages = Math.max(1, Math.ceil(shown.length / n));
+  page = Math.min(Math.max(page, 0), pages - 1);
+  $('list').replaceChildren(...shown.slice(page * n, page * n + n).map(kind));
+  $('pager').hidden = pages < 2;
+  $('pageNo').textContent = `ಪುಟ ${page + 1} / ${pages}`;
+  $('prev').disabled = page === 0;
+  $('next').disabled = page === pages - 1;
+}
+const turn = d => { page += d; draw(); };
+$('prev').onclick = () => turn(-1);
+$('next').onclick = () => turn(1);
+document.addEventListener('keydown', e => {
+  if (/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName) || e.altKey || e.ctrlKey || e.metaKey) return;
+  const d = { PageDown: 1, ArrowRight: 1, PageUp: -1, ArrowLeft: -1 }[e.key];
+  if (d && !$('pager').hidden) { e.preventDefault(); turn(d); }
+});
+let lastN = 0;
+new ResizeObserver(() => { const n = perPage(); if (n !== lastN) { page = Math.floor(page * lastN / n) || 0; lastN = n; draw(); } }).observe($('list'));
 
 function card(img, title, sub, onOpen, label) {
   const li = document.createElement('li');
@@ -76,7 +105,7 @@ function podcastItem(p) {
 
 function episodeItem(e) {
   const done = store.get('pod-pos', {})[e.audio];
-  const sub = [e.podcast, e.date, e.duration, done && 'ಅರ್ಧ ಕೇಳಿದೆ · in progress'].filter(Boolean).join(' · ');
+  const sub = [!show && e.podcast, e.date, e.duration, done && 'ಅರ್ಧ ಕೇಳಿದೆ · in progress'].filter(Boolean).join(' · ');
   const li = card(e.image || show?.image, e.title, sub, () => play(e), `Play ${e.title}`);
   li.dataset.audio = e.audio;
   li.classList.toggle('playing', current?.audio === e.audio);
@@ -105,7 +134,6 @@ async function open(p) {
     $('sDesc').textContent = p.description || '';
     $('filter').value = '';
     render();
-    $('show').scrollIntoView({ behavior: 'smooth', block: 'start' });
   } catch {
     $('status').textContent = 'This podcast is not available right now. It may have been removed from the list.';
   }

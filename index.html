@@ -29,8 +29,7 @@
   </a>
   <div class="eyebrow">ಪಾಡ್‌ಕಾಸ್ಟ್ ಸಂಚಯ · an open podcast directory by Sanchaya</div>
   <h1 class="title">ಪಾಡ್‌ಕಾಸ್ಟ್ <span class="accent">ಕೇಳಿ</span></h1>
-  <p class="tagline">Kannada podcasts in one place, then India's favourites.</p>
-</header>
+  </header>
 
 <nav class="tabs" role="tablist">
   <button class="active" data-tab="kannada" role="tab">ಕನ್ನಡ<span class="en">Kannada</span></button>
@@ -44,14 +43,19 @@
     <input id="filter" type="search" placeholder="ಹುಡುಕಿ · filter podcasts (story, news…)" aria-label="Filter podcasts" autocomplete="off">
   </div>
   <div id="show" class="show" hidden>
-    <button id="back" class="btn back">← ಹಿಂದೆ · back</button>
     <div class="show-head">
+      <button id="back" class="btn back" aria-label="Back to the list">←<span class="lbl"> ಹಿಂದೆ · back</span></button>
       <img id="sImg" alt="">
       <div><h2 id="sTitle"></h2><p id="sAuthor" class="muted"></p><p id="sDesc"></p></div>
     </div>
   </div>
   <p id="status" class="status" role="status">ಲೋಡ್ ಆಗುತ್ತಿದೆ… loading podcasts</p>
   <ul id="list" class="stations"></ul>
+  <nav id="pager" class="pager" aria-label="Pages" hidden>
+    <button id="prev" class="btn" aria-label="Previous page">←<span class="lbl"> ಹಿಂದಿನ · Previous</span></button>
+    <span id="pageNo" aria-live="polite"></span>
+    <button id="next" class="btn" aria-label="Next page"><span class="lbl">ಮುಂದಿನ · Next </span>→</button>
+  </nav>
   <p class="add"><a href="https://github.com/sanchaya/podcastsanchaya/issues/new?template=add-podcast.yml" target="_blank" rel="noopener">＋ ಪಾಡ್‌ಕಾಸ್ಟ್ ಸೇರಿಸಿ · Add a podcast</a> <span>(needs a free GitHub account; a bot checks the feed and adds it)</span></p>
 </div>
 
