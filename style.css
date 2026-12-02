@@ -178,3 +178,8 @@ footer{flex:0 0 auto;padding:6px 16px 8px;font-size:11px;white-space:nowrap;over
   .p-logo{width:38px;height:38px;}
 }
 .btn.back{white-space:nowrap;}
+/* Sister sites row, shown on every screen size; the current site is marked. */
+.sisters{display:inline;}
+.sisters a{text-decoration:none;}
+.sisters a[aria-current]{color:var(--ink);font-weight:600;text-decoration:underline;}
+@media (max-width:640px){ footer{display:block;} footer .extra{display:none;} }
