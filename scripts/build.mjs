@@ -36,7 +36,9 @@ async function search() {
 // India's top 100 on Apple Podcasts; the chart has no feed URLs, so look them up.
 async function chart() {
   try {
-    const ids = (await get('https://rss.applemarketingtools.com/api/v2/in/podcasts/top/100/podcasts.json', 'json', 60000)).feed.results.map(r => r.id);
+    // The newer chart API often answers GitHub runners with a 504, so fall back to the older iTunes chart feed.
+    const ids = await get('https://rss.applemarketingtools.com/api/v2/in/podcasts/top/100/podcasts.json', 'json', 60000).then(j => j.feed.results.map(r => r.id))
+      .catch(() => get('https://itunes.apple.com/in/rss/toppodcasts/limit=100/json', 'json', 60000).then(j => j.feed.entry.map(e => e.id.attributes['im:id'])));
     const out = [];
     for (let i = 0; i < ids.length; i += 50) {
       const j = await get(`https://itunes.apple.com/lookup?entity=podcast&id=${ids.slice(i, i + 50).join(',')}`, 'json', 60000);
