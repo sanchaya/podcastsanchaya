@@ -36,14 +36,14 @@ async function search() {
 // India's top 100 on Apple Podcasts; the chart has no feed URLs, so look them up.
 async function chart() {
   try {
-    const ids = (await get('https://rss.applemarketingtools.com/api/v2/in/podcasts/top/100/podcasts.json', 'json')).feed.results.map(r => r.id);
+    const ids = (await get('https://rss.applemarketingtools.com/api/v2/in/podcasts/top/100/podcasts.json', 'json', 60000)).feed.results.map(r => r.id);
     const out = [];
     for (let i = 0; i < ids.length; i += 50) {
-      const j = await get(`https://itunes.apple.com/lookup?entity=podcast&id=${ids.slice(i, i + 50).join(',')}`, 'json');
+      const j = await get(`https://itunes.apple.com/lookup?entity=podcast&id=${ids.slice(i, i + 50).join(',')}`, 'json', 60000);
       out.push(...j.results.map(r => ({ feed: r.feedUrl, genre: r.primaryGenreName, india: true })));
     }
     return out;
-  } catch (e) { console.log('chart failed', e.message); return []; }
+  } catch (e) { console.log('chart failed', e.message, e.cause?.message || ''); return []; }
 }
 
 async function build() {
