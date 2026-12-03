@@ -17,19 +17,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Kannada:wght@600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@1,9..144,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=202612021912">
+<link rel="stylesheet" href="style.css?v=202612030600">
 </head>
 <body>
 <div class="lattice"></div>
 <div class="wrap">
 
 <header class="hero">
-  <a class="brand" href="./" aria-label="ಪಾಡ್‌ಕಾಸ್ಟ್ ಸಂಚಯ home">
+  <a class="brand" href="https://podcast.sanchaya.net/" aria-label="ಪಾಡ್‌ಕಾಸ್ಟ್ ಸಂಚಯ home">
     <img src="img/sanchaya-logo.png" alt="ಸಂಚಯ logo" class="brand-logo">
   </a>
-  <div class="eyebrow">ಪಾಡ್‌ಕಾಸ್ಟ್ ಸಂಚಯ · an open podcast directory by Sanchaya</div>
-  <h1 class="title">ಪಾಡ್‌ಕಾಸ್ಟ್ <span class="accent">ಕೇಳಿ</span></h1>
-  </header>
+  <div>
+    <div class="eyebrow">ಪಾಡ್‌ಕಾಸ್ಟ್ ಸಂಚಯ · an open podcast directory by Sanchaya</div>
+    <h1 class="title">ಪಾಡ್‌ಕಾಸ್ಟ್ <span class="accent">ಕೇಳಿ</span></h1>
+  </div>
+  <p class="tagline">Kannada podcasts first, then India's favourites.</p>
+</header>
 
 <nav class="tabs" role="tablist">
   <button class="active" data-tab="kannada" role="tab">ಕನ್ನಡ<span class="en">Kannada</span></button>
@@ -56,7 +59,6 @@
     <span id="pageNo" aria-live="polite"></span>
     <button id="next" class="btn" aria-label="Next page"><span class="lbl">ಮುಂದಿನ · Next </span>→</button>
   </nav>
-  <p class="add"><a href="https://github.com/sanchaya/podcastsanchaya/issues/new?template=add-podcast.yml" target="_blank" rel="noopener">＋ ಪಾಡ್‌ಕಾಸ್ಟ್ ಸೇರಿಸಿ · Add a podcast</a> <span>(needs a free GitHub account; a bot checks the feed and adds it)</span></p>
 </div>
 
 </div>
@@ -72,9 +74,11 @@
 </div>
 <audio id="audio" preload="none"></audio>
 
-<footer><nav class="sisters" aria-label="Sanchaya sites"><a href="https://radio.sanchaya.net">ರೇಡಿಯೋ</a> · <a href="https://tv.sanchaya.net">ಟಿವಿ</a> · <a href="./" aria-current="page">ಪಾಡ್‌ಕಾಸ್ಟ್</a> · <a href="https://cinema.sanchaya.net">ಚಿತ್ರ</a></nav><span class="extra"> · © <a href="https://sanchaya.org" target="_blank" rel="noopener">ಸಂಚಯ</a> ಮತ್ತು <a href="https://sanchifoundation.org" target="_blank" rel="noopener">ಸಂಚಿ ಫೌಂಡೇಶನ್</a></span></footer>
+<footer>
+<nav class="sisters" aria-label="Sanchaya sister sites"><a href="https://radio.sanchaya.net">ರೇಡಿಯೋ · Radio</a><a href="https://tv.sanchaya.net">ಟಿವಿ · TV</a><a href="https://podcast.sanchaya.net" aria-current="page">ಪಾಡ್‌ಕಾಸ್ಟ್ · Podcast</a><a href="https://cinema.sanchaya.net">ಸಿನಿಮಾ · Cinema</a></nav>
+<a href="https://github.com/sanchaya/podcastsanchaya/issues/new?template=add-podcast.yml" target="_blank" rel="noopener">＋ ಪಾಡ್‌ಕಾಸ್ಟ್ ಸೇರಿಸಿ · Add a podcast</a> <span class="extra">· audio plays from each podcast's own public feed</span> · © <a href="https://sanchaya.org" target="_blank" rel="noopener">ಸಂಚಯ</a> ಮತ್ತು <a href="https://sanchifoundation.org" target="_blank" rel="noopener">ಸಂಚಿ ಫೌಂಡೇಶನ್</a></footer>
 
 <!-- data-cfasync: keep Cloudflare Rocket Loader from rewriting this; it breaks module scripts -->
-<script data-cfasync="false" src="app.js?v=202612021912" type="module"></script>
+<script data-cfasync="false" src="app.js?v=202612030600" type="module"></script>
 </body>
 </html>
