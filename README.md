@@ -1,5 +1,7 @@
 # ಪಾಡ್‌ಕಾಸ್ಟ್ ಸಂಚಯ · Podcast Sanchaya
 
+[![Podcast Sanchaya](img/og.png)](https://podcast.sanchaya.net)
+
 A simple, static directory of Kannada podcasts with a player in the browser. Live at https://podcast.sanchaya.net (GitHub Pages; no backend). Sister site of [ರೇಡಿಯೋ ಸಂಚಯ](https://radio.sanchaya.net) and [ಟಿವಿ ಸಂಚಯ](https://tv.sanchaya.net).
 
 - **ಕನ್ನಡ** – Kannada podcasts · **ಹೊಸತು** – the newest Kannada episodes · **ಭಾರತ** – India's top podcasts on Apple Podcasts · **ಮೆಚ್ಚಿನವು** – favourites saved in your browser
