@@ -1,5 +1,14 @@
 [
  {
+  "title": "LDE: ಸೈತಾನನ ಅಂತಿಮ ದಿನದ ಮೋಸ 01",
+  "date": "2026-12-20",
+  "audio": "https://podcasts.awr.org/Audio/Asia/LowResWeb/KANPU/VOH/KANPU_VOHx_20261220_1.mp3",
+  "duration": "1735",
+  "id": "e18f4758d459",
+  "podcast": "AWR Kannada / ಕನ್ನಡ / Kannaḍa",
+  "image": "https://podcasts.awr.org/xml/logos/KANPU_VOH_Podcast_Graphic_3000.jpg"
+ },
+ {
   "title": "KANPU_VOHx_20261219_7",
   "date": "2026-12-19",
   "audio": "https://podcasts.awr.org/Audio/Asia/LowResWeb/KANPU/VOH/KANPU_VOHx_20261219_7.mp3",
@@ -9,6 +18,33 @@
   "image": "https://podcasts.awr.org/xml/logos/KANPU_VOH_Podcast_Graphic_3000.jpg"
  },
  {
+  "title": "Kannada Harate Katte 2026-12-19 13:00",
+  "date": "2026-12-19",
+  "audio": "https://shows.aiir.com/public/podcasts/media/da3ed7e1-9ff0-442c-8f36-1a5150fa5217/560f1d4b-a5b7-4a4a-9a96-1521b1569cad.aac",
+  "duration": "01:00:00",
+  "id": "24b472f17138",
+  "podcast": "Kannada Harate Katte",
+  "image": "https://shows.aiir.com/public/podcasts/images/da3ed7e1-9ff0-442c-8f36-1a5150fa5217/6b9d74436331.jpg"
+ },
+ {
+  "title": "ಲೋಗೋಸ್ ಆದಿಯ ವಾಕ್ಯ ಏಸುಕ್ರಿಸ್ತನು_Logos, the Word in the beginning, is Jesus Christ-Satyaveda Adhyayana-15th Dec 2026",
+  "date": "2026-12-19",
+  "audio": "https://mcdn.podbean.com/mf/web/imvvurjtsaezdpwx/Satyaveda_Adhyayana-_Logos_the_Word_in_the_beginning_is_Jesus_Christ_ed-Dec_19th_2026asavf.mp3",
+  "duration": "1231",
+  "id": "d8848aecd8b6",
+  "podcast": "FEBA Online - Kannada",
+  "image": "https://pbcdn1.podbean.com/imglogo/image-logo/22506130/Internet_programs_logoa6l59.png"
+ },
+ {
+  "title": "ನಿರೀಕ್ಷೆಯ ವಾಕ್ಯ - 20 ಡಿಸೆಂಬರ್ 2026",
+  "date": "2026-12-19",
+  "audio": "https://content.rss.com/episodes/278549/3446704/newhopetv/2026_12_19_14_17_33_c5895741-8ca6-4738-ac38-f6e38ce81abc.mp3",
+  "duration": "337",
+  "id": "aad6f8f17f62",
+  "podcast": "New Hope TV Kannada",
+  "image": "https://media.rss.com/newhopetv/20240707_030711_56c2040a15a8bdf5fa9e91c818aea856.png"
+ },
+ {
   "title": "KANPU_VOHx_20261218_6",
   "date": "2026-12-18",
   "audio": "https://podcasts.awr.org/Audio/Asia/LowResWeb/KANPU/VOH/KANPU_VOHx_20261218_6.mp3",
@@ -16,15 +52,6 @@
   "id": "e18f4758d459",
   "podcast": "AWR Kannada / ಕನ್ನಡ / Kannaḍa",
   "image": "https://podcasts.awr.org/xml/logos/KANPU_VOH_Podcast_Graphic_3000.jpg"
- },
- {
-  "title": "\"ಕಿಲಿಗ್\" - \"Kilig\" | kannada pusthaka parichaya | ಕನ್ನಡ ಪುಸ್ತಕ ಪರಿಚಯ",
-  "date": "2026-12-18",
-  "audio": "https://anchor.fm/s/2b6acd74/podcast/play/131700242/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F24987125-6142-c00a-b03a-27528ff5897c.mp3",
-  "duration": "00:04:35",
-  "id": "f04f1c9a0401",
-  "podcast": "Kannada Pusthaka Parichaya | ಕನ್ನಡ ಪುಸ್ತಕ ಪರಿಚಯ",
-  "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/7184197/7184197-1767412211229-7022849d12ced.jpg"
  },
  {
   "title": "ಯೇಸುವಿನ ಜನನದ ಐದು ಮಹತ್ವಗಳು-Five importance of Jesus' Birth_Ondhe Marga-18th Dec 2026",
@@ -52,6 +79,15 @@
   "id": "aad6f8f17f62",
   "podcast": "New Hope TV Kannada",
   "image": "https://media.rss.com/newhopetv/20240707_030711_56c2040a15a8bdf5fa9e91c818aea856.png"
+ },
+ {
+  "title": "\"ಕಿಲಿಗ್\" - \"Kilig\" | kannada pusthaka parichaya | ಕನ್ನಡ ಪುಸ್ತಕ ಪರಿಚಯ",
+  "date": "2026-12-18",
+  "audio": "https://anchor.fm/s/2b6acd74/podcast/play/131700242/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F24987125-6142-c00a-b03a-27528ff5897c.mp3",
+  "duration": "00:04:35",
+  "id": "f04f1c9a0401",
+  "podcast": "Kannada Pusthaka Parichaya | ಕನ್ನಡ ಪುಸ್ತಕ ಪರಿಚಯ",
+  "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/7184197/7184197-1767412211229-7022849d12ced.jpg"
  },
  {
   "title": "Kasturi Kannada 2026-12-18 12:00",
@@ -135,15 +171,6 @@
   "image": "https://pbcdn1.podbean.com/imglogo/image-logo/22506130/Internet_programs_logoa6l59.png"
  },
  {
-  "title": "ಬೆಳಕಿನಿಂದ ಎಲ್ಲಾ ಕೃತ್ಯಗಳ ನಿಜಗುಣ ತೋರಿಬರುತ್ತದೆ | Dr. Albert Sudarshan",
-  "date": "2026-12-16",
-  "audio": "https://content.rss.com/episodes/278549/3430567/newhopetv/2026_12_16_17_47_31_63310006-d5a4-4620-bef2-b8f8c5462e9b.mp3",
-  "duration": "1695",
-  "id": "aad6f8f17f62",
-  "podcast": "New Hope TV Kannada",
-  "image": "https://media.rss.com/newhopetv/20240707_030711_56c2040a15a8bdf5fa9e91c818aea856.png"
- },
- {
   "title": "#78 ಮಾನಸಿಕ ತಳಮಳ ನಿವಾರಣೆ ಹೇಗೆ?",
   "date": "2026-12-16",
   "audio": "https://traffic.megaphone.fm/ISHAFOUNDATIONINC9381663253.mp3",
@@ -196,15 +223,6 @@
   "id": "7f7022bd2a8c",
   "podcast": "Questions about life Kannada Podcast",
   "image": "https://pbcdn1.podbean.com/imglogo/image-logo/21826364/14001400.jpg"
- },
- {
-  "title": "LDE: 156 ಸೈತಾನನ ಅಂತಿಮ ದಿನದ ಮೋಸ 02",
-  "date": "2026-12-14",
-  "audio": "https://podcasts.awr.org/Audio/Asia/LowResWeb/KANPU/VOH/KANPU_VOHx_20261214_2.mp3",
-  "duration": "1735",
-  "id": "e18f4758d459",
-  "podcast": "AWR Kannada / ಕನ್ನಡ / Kannaḍa",
-  "image": "https://podcasts.awr.org/xml/logos/KANPU_VOH_Podcast_Graphic_3000.jpg"
  },
  {
   "title": "#76 ಸದ್ಗುರುಗಳು ದೇಹ ತ್ಯಜಿಸಿದ ಮೇಲೆ...",
@@ -277,15 +295,6 @@
   "id": "fcf068027881",
   "podcast": "Namma Spoken Kannada — Bengaluru Commute Immersion",
   "image": "https://learnwithdheeraj.github.io/namma-spoken-kannada-podcast/cover_3000x3000.jpg"
- },
- {
-  "title": "ಯೇಸುವಿನ ಜನನದಲ್ಲಿ ಐದು ಮಹಿಳೆಯರು_Five women in the birth of Jesus-Satyaveda Adhyayana-12th Dec 2026",
-  "date": "2026-12-12",
-  "audio": "https://mcdn.podbean.com/mf/web/8d7k66nj2jn4zzux/Satyaveda_Adhyayna-_Five_women_in_the_birth_of_jesus-ed_Dec_12th_202677igd.mp3",
-  "duration": "1166",
-  "id": "d8848aecd8b6",
-  "podcast": "FEBA Online - Kannada",
-  "image": "https://pbcdn1.podbean.com/imglogo/image-logo/22506130/Internet_programs_logoa6l59.png"
  },
  {
   "title": "Kannada Harate Katte 2026-12-12 13:00",
@@ -538,15 +547,6 @@
   "id": "d2c3291a8526",
   "podcast": "Kannada Narations",
   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/4491146/4491146-1789440099600-56d7efb1677a2.jpg"
- },
- {
-  "title": "Kannada Harate Katte 2026-11-14 13:00",
-  "date": "2026-11-14",
-  "audio": "https://shows.aiir.com/public/podcasts/media/da3ed7e1-9ff0-442c-8f36-1a5150fa5217/3620ad73-84be-41c5-b4fe-a77c489f82af.aac",
-  "duration": "01:00:00",
-  "id": "24b472f17138",
-  "podcast": "Kannada Harate Katte",
-  "image": "https://shows.aiir.com/public/podcasts/images/da3ed7e1-9ff0-442c-8f36-1a5150fa5217/6b9d74436331.jpg"
  },
  {
   "title": "CONTENT CREATOR VADIRAJ WITH RJ VIVEK INTERVIEW",
